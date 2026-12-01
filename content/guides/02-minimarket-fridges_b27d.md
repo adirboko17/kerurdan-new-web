@@ -18,7 +18,7 @@ target_keyword: "מקררים למינימרקט"
 - בחנות שרוצה לשמור על הקור בפנים – חלבייה עם דלתות.
 - במעבר צר – דלתות הזזה, שלא נפתחות לתוך המעבר.
 
-ראו את [כל החלביות](https://www.kerurdan.co.il/catalog/dairy), למשל [Capri – חלבייה פתוחה](https://www.kerurdan.co.il/product/05647ca0-2a2c-4ad6-bbf7-915642c2e230) או [Capri SD – דלתות הזזה](https://www.kerurdan.co.il/product/1c68b4c5-6415-4b40-85f0-7200f207d4e0).
+ראו את [כל החלביות](https://www.kerurdan.co.il/catalog/dairy), למשל [Capri – חלבייה פתוחה](https://www.kerurdan.co.il/product/05647ca0-2a2c-4ad6-bbf7-915642c2e230) או [Capri SD – דלתות הזזה](https://www.kerurdan.co.il/product/1c68b4c5-6415-4b40-85f0-7200f207d4e0). על פינת פירות וירקות מקוררת – [מקרר לפירות וירקות לחנות](https://www.kerurdan.co.il/guides/fruit-vegetable-display-fridge).
 
 ## 2. מקרר שתייה ליד הקופה
 
