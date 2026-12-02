@@ -37,6 +37,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
   refrigerators: [
     "minimarket-fridges-guide",
     "fruit-vegetable-display-fridge",
+    "industrial-fridge-guide",
     "butcher-shop-refrigeration",
     "display-freezer-ice-cream",
     "upright-display-fridge-drinks",

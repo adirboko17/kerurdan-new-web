@@ -55,6 +55,10 @@ export const GUIDE_COVERS: Record<string, GuideCover> = {
     file: "fruit-vegetable-display-fridge",
     alt: "חלבייה פתוחה עם פירות וירקות בחנות",
   },
+  "industrial-fridge-guide": {
+    file: "industrial-fridge-guide",
+    alt: "מקרר תעשייתי עומד מנירוסטה במטבח מקצועי עם ירקות טריים",
+  },
 };
 
 export function getGuideCover(slug: string): GuideCover | undefined {
