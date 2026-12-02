@@ -430,6 +430,8 @@ function mapListingImages(
   const seen = new Set<string>();
   const images: Product["images"] = [];
 
+  const fallbackAlt = (base: string) => `תמונת מוצר: ${base}`;
+
   const add = (src: string | null, alt: string) => {
     const next = bustImageUrl(src, version);
     if (!next || seen.has(next)) return;
@@ -437,11 +439,11 @@ function mapListingImages(
     images.push({ src: next, alt, fit: "contain" });
   };
 
-  add(primary, title);
+  add(primary, fallbackAlt(title));
   extra
     .filter((image) => image.kind === "gallery" && image.status === "active")
     .sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0))
-    .forEach((image) => add(image.image_url, image.alt_text || title));
+    .forEach((image) => add(image.image_url, image.alt_text?.trim() || fallbackAlt(title)));
 
   return images;
 }

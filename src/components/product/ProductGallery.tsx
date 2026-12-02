@@ -104,7 +104,7 @@ export function ProductGallery({ product }: { product: Product }) {
                 outline: !fromThumb && media?.activeImageSrc ? "none" : shot === index ? "1.5px solid var(--ac)" : "none",
               }}
             >
-              <Image src={image.src} alt="" fill sizes="120px" style={{ objectFit: "cover" }} />
+              <Image src={image.src} alt={image.alt} fill sizes="120px" style={{ objectFit: "cover" }} />
             </button>
           ))}
         </div>

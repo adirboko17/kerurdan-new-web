@@ -71,7 +71,12 @@ export function RelatedCategories({ categories }: { categories: Category[] }) {
           <Link href={`/catalog/${item.slug}`} key={item.slug} className="rel-card">
             <div className="rel-media" style={{ background: item.image ? "var(--paper)" : "#0A0B0C" }}>
               {item.image ? (
-                <SiteImage src={item.image.src} alt={item.name} fit="contain" padding="9%" />
+                <SiteImage
+                  src={item.image.src}
+                  alt={item.image.alt || `${item.name} – ציוד קירור מסחרי`}
+                  fit="contain"
+                  padding="9%"
+                />
               ) : (
                 <ImageSlot placeholder={item.placeholder} />
               )}
