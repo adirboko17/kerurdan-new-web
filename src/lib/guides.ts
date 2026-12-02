@@ -25,7 +25,7 @@ export type GuideArticleMeta = {
 export const GUIDE_DATE_PUBLISHED = "2026-10-25";
 
 export const guidesByCategory: Record<CategorySlug, string[]> = {
-  dairy: ["how-to-choose-dairy-fridge"],
+  dairy: ["how-to-choose-dairy-fridge", "fruit-vegetable-display-fridge"],
   deli: ["deli-fridge-what-to-check", "butcher-shop-refrigeration", "restaurant-fridges-guide"],
   freezers: [
     "butcher-shop-refrigeration",
@@ -36,6 +36,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
   ],
   refrigerators: [
     "minimarket-fridges-guide",
+    "fruit-vegetable-display-fridge",
     "butcher-shop-refrigeration",
     "display-freezer-ice-cream",
     "upright-display-fridge-drinks",
@@ -100,7 +101,7 @@ function parseGuideFile(fileName: string): GuideArticleMeta {
     excerpt: metaDescription,
     faq: extractFaq(body),
     bodyMarkdown: body.trim(),
-    datePublished: GUIDE_DATE_PUBLISHED,
+    datePublished: data.date_published ?? GUIDE_DATE_PUBLISHED,
   };
 }
 
