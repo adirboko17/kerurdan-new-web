@@ -59,6 +59,10 @@ export const GUIDE_COVERS: Record<string, GuideCover> = {
     file: "industrial-fridge-guide",
     alt: "מקרר תעשייתי עומד מנירוסטה במטבח מקצועי עם ירקות טריים",
   },
+  "industrial-freezer-business": {
+    file: "industrial-freezer-business",
+    alt: "מקפיאים תעשייתיים עומדים מנירוסטה ומקפיא שוכב עם מכסה זכוכית לעסק",
+  },
 };
 
 export function getGuideCover(slug: string): GuideCover | undefined {

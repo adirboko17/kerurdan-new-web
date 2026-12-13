@@ -19,9 +19,21 @@ function sentenceParts(product: Product) {
   return parts.filter(Boolean);
 }
 
+const PRODUCT_TITLE_SOFT_MAX = 64;
+
 export function productSeoTitle(product: Product): string {
   const tail = sentenceParts(product).join(" · ");
-  return tail ? `${product.name} – ${tail} | ${SITE.name}` : `${product.name} | ${SITE.name}`;
+  const rich = tail ? `${product.name} – ${tail} | ${SITE.name}` : `${product.name} | ${SITE.name}`;
+  if (rich.length <= PRODUCT_TITLE_SOFT_MAX) return rich;
+
+  const subcategory = product.subcategoryName?.trim();
+  const medium = subcategory
+    ? `${product.name} – ${subcategory} | ${SITE.name}`
+    : `${product.name} – ${product.categoryName} | ${SITE.name}`;
+  if (medium.length <= PRODUCT_TITLE_SOFT_MAX) return medium;
+
+  const compact = `${product.name} | ${product.categoryName} | ${SITE.name}`;
+  return compact.length <= PRODUCT_TITLE_SOFT_MAX ? compact : `${product.name} | ${SITE.name}`;
 }
 
 export function productSeoDescription(product: Product): string {
@@ -76,8 +88,11 @@ export function productSeoParagraph(product: Product): string {
 }
 
 export function productImageAlt(product: Product, index: number, fallback?: string | null): string {
-  if (fallback?.trim() && fallback.trim() !== product.name) {
-    return fallback.trim();
+  const trimmed = fallback?.trim();
+  const genericListingAlt =
+    !trimmed || trimmed === product.name || trimmed === `תמונת מוצר: ${product.name}`;
+  if (trimmed && !genericListingAlt) {
+    return trimmed;
   }
   const kind = index === 0 ? "תמונת מוצר" : `תמונה ${index + 1}`;
   const context = [product.name, product.subcategoryName, product.categoryName].filter(Boolean).join(" – ");

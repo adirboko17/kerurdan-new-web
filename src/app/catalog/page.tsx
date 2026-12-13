@@ -38,7 +38,7 @@ export default async function CatalogPage() {
                   {image ? (
                     <SiteImage
                       src={image.src}
-                      alt={category.name}
+                      alt={image.alt || `${category.name} – ציוד קירור מסחרי`}
                       fit="contain"
                       padding="12%"
                       sizes="(max-width: 1100px) 50vw, 25vw"
