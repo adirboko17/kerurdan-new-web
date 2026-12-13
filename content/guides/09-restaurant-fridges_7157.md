@@ -60,7 +60,7 @@ target_keyword: "מקררים למסעדות"
 
 ## איך אנחנו עוזרים למסעדות
 
-שלחו לנו את סוג המסעדה, תמונה של המטבח ומידות משוערות, ונחזור עם הצעה לחלוקת הקירור והצעת מחיר. אפשר לראות את כל [המקררים התעשייתיים והמסחריים](https://www.kerurdan.co.il/catalog/refrigerators) באתר, ואם מתלבטים בין סוגים, יש לנו מדריך על [מקרר תעשייתי או מסחרי](https://www.kerurdan.co.il/guides/commercial-vs-industrial-fridge).
+שלחו לנו את סוג המסעדה, תמונה של המטבח ומידות משוערות, ונחזור עם הצעה לחלוקת הקירור והצעת מחיר. אפשר לראות את כל [המקררים התעשייתיים והמסחריים](https://www.kerurdan.co.il/catalog/refrigerators) באתר, ואם מתלבטים בין סוגים, יש לנו מדריך על [מקרר תעשייתי או מסחרי](https://www.kerurdan.co.il/guides/commercial-vs-industrial-fridge) ועל [בחירת מקרר תעשייתי](https://www.kerurdan.co.il/guides/industrial-fridge-guide).
 
 ## שאלות נפוצות
 
