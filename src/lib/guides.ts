@@ -28,6 +28,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
   dairy: ["how-to-choose-dairy-fridge", "fruit-vegetable-display-fridge"],
   deli: ["deli-fridge-what-to-check", "butcher-shop-refrigeration", "restaurant-fridges-guide"],
   freezers: [
+    "industrial-freezer-business",
     "butcher-shop-refrigeration",
     "display-freezer-ice-cream",
     "upright-vs-chest-freezer-business",
