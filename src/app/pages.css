@@ -2686,7 +2686,7 @@ html:has(.site-intro:not(.is-leaving)) .cookie-bar {
 }
 
 .guide-article-layout {
-  padding: clamp(28px, 4vw, 48px) 0 clamp(40px, 5vw, 64px);
+  padding-block: clamp(28px, 4vw, 48px) clamp(40px, 5vw, 64px);
   display: flex;
   flex-direction: column;
   gap: clamp(28px, 3.5vw, 40px);
