@@ -25,8 +25,8 @@ export type GuideArticleMeta = {
 export const GUIDE_DATE_PUBLISHED = "2026-10-25";
 
 export const guidesByCategory: Record<CategorySlug, string[]> = {
-  dairy: ["how-to-choose-dairy-fridge", "fruit-vegetable-display-fridge"],
-  deli: ["deli-fridge-what-to-check", "butcher-shop-refrigeration", "restaurant-fridges-guide"],
+  dairy: ["display-fridge-business", "how-to-choose-dairy-fridge", "fruit-vegetable-display-fridge"],
+  deli: ["display-fridge-business", "deli-fridge-what-to-check", "butcher-shop-refrigeration", "restaurant-fridges-guide"],
   freezers: [
     "industrial-freezer-business",
     "butcher-shop-refrigeration",
@@ -36,6 +36,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
     "restaurant-fridges-guide",
   ],
   refrigerators: [
+    "display-fridge-business",
     "minimarket-fridges-guide",
     "fruit-vegetable-display-fridge",
     "industrial-fridge-guide",
