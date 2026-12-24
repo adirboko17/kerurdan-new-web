@@ -20,7 +20,7 @@ date_published: "2026-12-08"
 
 ## 2. עומד או שוכב?
 
-- **מקפיא עומד** – תופס מעט רצפה, מנצל את הגובה, והמדפים מסודרים. בסדרת Alaska יש מדלת אחת ועד ארבע דלתות: [D1](https://www.kerurdan.co.il/product/7b707eef-78e1-430d-8905-bb589ef409d6), [D2](https://www.kerurdan.co.il/product/ef8a2373-5f62-4be1-aa7e-db0a5b51371b), [D3](https://www.kerurdan.co.il/product/759fb973-5e53-49e5-b42d-0057c7d1da06), [D4](https://www.kerurdan.co.il/product/87631054-20c7-4778-88b2-e2504d317dff).
+- **מקפיא עומד** – תופס מעט רצפה, מנצל את הגובה, והמדפים מסודרים. בסדרת Alaska יש מדלת אחת ועד ארבע דלתות: [D1](https://www.kerurdan.co.il/product/7b707eef-78e1-430d-8905-bb589ef409d6), [D2](https://www.kerurdan.co.il/product/ef8a2373-5f62-4be1-aa7e-db0a5b51371b), [D3](https://www.kerurdan.co.il/product/759fb973-5e53-49e5-b42d-0057c7d1da06), [D4](https://www.kerurdan.co.il/product/87631054-20c7-4778-88b2-e2504d317dff). לבחירה בין נירוסטה לדלת זכוכית, מספר דלתות ומנוע – ראו [מקפיא עומד תעשייתי לעסק – איך בוחרים?](https://www.kerurdan.co.il/guides/upright-industrial-freezer).
 - **מקפיא שוכב** – נפתח מלמעלה, מחזיק כמויות גדולות ומתאים לתצוגה באמצע החנות. בקטלוג: [Torino](https://www.kerurdan.co.il/product/0e4498ff-7578-4354-b57b-8c72d87e6d62), [Paros](https://www.kerurdan.co.il/product/b568a7fe-d8af-4407-8ef5-1216c2dccad7), [Madrid](https://www.kerurdan.co.il/product/f5332032-e891-4ae9-ab32-3a6a5e5a276f), [Corfu](https://www.kerurdan.co.il/product/43d9ad8f-f228-4a9d-a78d-a1daf67673ca) ו-[Parma](https://www.kerurdan.co.il/product/cd3ce721-dc77-4225-bf97-2da138c69550).
 
 השוואה מפורטת יותר כתבנו במדריך [מקפיא עומד או שוכב לעסק](https://www.kerurdan.co.il/guides/upright-vs-chest-freezer-business).
