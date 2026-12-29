@@ -18,7 +18,7 @@ target_keyword: "מקררים למסעדות"
 - **מטבח קטן או בית קפה עם מטבח:** בדרך כלל דלת אחת, כמו [Naples – מקרר נירוסטה עומד דלת אחת](https://www.kerurdan.co.il/product/bc490c17-226f-4281-bcc3-d3b135bfdc76).
 - **מסעדה עם עומס או קייטרינג:** שתי דלתות, כמו [Boston – מקרר נירוסטה עומד 2 דלתות](https://www.kerurdan.co.il/product/c3886e39-9c29-489f-9299-c47975a2fdce).
 
-הרחבנו על הבחירה הזו במדריך [מקרר נירוסטה עומד למסעדה ולמטבח מקצועי](https://www.kerurdan.co.il/guides/stainless-steel-upright-fridge).
+הרחבנו על הבחירה הזו במדריך [מקרר נירוסטה עומד למסעדה ולמטבח מקצועי](https://www.kerurdan.co.il/guides/stainless-steel-upright-fridge). לבית קפה עם מטבח קטן, ראו גם [ציוד קירור לבית קפה](https://www.kerurdan.co.il/guides/cafe-refrigeration-equipment).
 
 ## 2. מקפיא
 

@@ -35,6 +35,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
     "upright-vs-chest-freezer-business",
     "stainless-steel-upright-fridge",
     "restaurant-fridges-guide",
+    "cafe-refrigeration-equipment",
   ],
   refrigerators: [
     "display-fridge-business",
@@ -45,6 +46,7 @@ export const guidesByCategory: Record<CategorySlug, string[]> = {
     "display-freezer-ice-cream",
     "upright-display-fridge-drinks",
     "cake-display-fridge-cafe",
+    "cafe-refrigeration-equipment",
     "commercial-vs-industrial-fridge",
     "stainless-steel-upright-fridge",
     "restaurant-fridges-guide",

@@ -50,6 +50,8 @@ Fiji מגיע בשתי תצורות מידה:
 - **מקרר שתייה לשירות עצמי** – כשאין הרבה מקום, מקרר צר כמו [Phuket – מקרר עומד דלת אחת צר](https://www.kerurdan.co.il/product/8996f1ed-1a14-4abb-a98c-744e4efa06ba), בגובה 188 ס״מ, בעומק 48 ס״מ וברוחב 42 ס״מ, עם נפח של 220 ליטר. כשיש יותר מקום, [Malta D1 – מקרר עומד דלת אחת](https://www.kerurdan.co.il/product/6696e5d0-97ef-4022-bfae-89a5430e7e4e) עם נפח של 620 ליטר. יש לנו גם מדריך על [מקרר תצוגה עומד לשתייה](https://www.kerurdan.co.il/guides/upright-display-fridge-drinks).
 - **מקפיא** – לגלידות, למאפים קפואים ולמלאי. אם לא בטוחים איזה סוג מתאים, יש מדריך על [מקפיא עומד או מקפיא שוכב](https://www.kerurdan.co.il/guides/upright-vs-chest-freezer-business).
 
+לתמונה המלאה של הקירור בבית קפה, ראו [ציוד קירור לבית קפה](https://www.kerurdan.co.il/guides/cafe-refrigeration-equipment).
+
 ## טעויות נפוצות
 
 - **להעמיד את הוויטרינה רחוק מהקופה.** עוגה שהלקוח לא רואה בזמן שהוא מזמין, נמכרת פחות.
